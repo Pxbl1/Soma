@@ -1,0 +1,14 @@
+c:\Users\pablo\Downloads\Soma\Soma\bin\Debug\net6.0-windows\SomaPares.exe
+c:\Users\pablo\Downloads\Soma\Soma\bin\Debug\net6.0-windows\SomaPares.deps.json
+c:\Users\pablo\Downloads\Soma\Soma\bin\Debug\net6.0-windows\SomaPares.runtimeconfig.json
+c:\Users\pablo\Downloads\Soma\Soma\bin\Debug\net6.0-windows\SomaPares.dll
+c:\Users\pablo\Downloads\Soma\Soma\bin\Debug\net6.0-windows\SomaPares.pdb
+c:\Users\pablo\Downloads\Soma\Soma\obj\Debug\net6.0-windows\SomaPares.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pablo\Downloads\Soma\Soma\obj\Debug\net6.0-windows\SomaPares.AssemblyInfoInputs.cache
+c:\Users\pablo\Downloads\Soma\Soma\obj\Debug\net6.0-windows\SomaPares.AssemblyInfo.cs
+c:\Users\pablo\Downloads\Soma\Soma\obj\Debug\net6.0-windows\SomaPares.csproj.CoreCompileInputs.cache
+c:\Users\pablo\Downloads\Soma\Soma\obj\Debug\net6.0-windows\SomaPares.dll
+c:\Users\pablo\Downloads\Soma\Soma\obj\Debug\net6.0-windows\refint\SomaPares.dll
+c:\Users\pablo\Downloads\Soma\Soma\obj\Debug\net6.0-windows\SomaPares.pdb
+c:\Users\pablo\Downloads\Soma\Soma\obj\Debug\net6.0-windows\SomaPares.genruntimeconfig.cache
+c:\Users\pablo\Downloads\Soma\Soma\obj\Debug\net6.0-windows\ref\SomaPares.dll

@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Soma", "Soma", "{F59711CE-783C-6917-BA1B-125934504340}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SomaPares", "Soma\SomaPares.csproj", "{D63463F1-2ABA-A2D3-5A59-7418DF8DFF6F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D63463F1-2ABA-A2D3-5A59-7418DF8DFF6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D63463F1-2ABA-A2D3-5A59-7418DF8DFF6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D63463F1-2ABA-A2D3-5A59-7418DF8DFF6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D63463F1-2ABA-A2D3-5A59-7418DF8DFF6F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D63463F1-2ABA-A2D3-5A59-7418DF8DFF6F} = {F59711CE-783C-6917-BA1B-125934504340}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {76C88E16-E703-4579-BDDD-2258DEE4095C}
+	EndGlobalSection
+EndGlobal
